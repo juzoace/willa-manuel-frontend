@@ -1,0 +1,12 @@
+[
+  {
+    "id": "main",
+    "name": "Main Account",
+    "balance": 1250.75
+  },
+  {
+    "id": "savings",
+    "name": "Savings Account",
+    "balance": 5420.30
+  }
+]

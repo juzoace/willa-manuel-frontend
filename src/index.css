@@ -1,0 +1,76 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Dynamo';
+  src: url('../src/assets/fonts/Dynamo.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal; 
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('../src/assets/fonts/Poppins-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal; 
+}
+
+@font-face {
+  font-family: 'OpenSans';
+  src: url('../src/assets/fonts/OpenSans-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal; 
+}
+
+@theme {
+     --font-dynamo: 'Dynamo', sans-serif;
+}
+
+.default-spacing{
+    @apply md:pl-[7.8rem] md:pr-24 px-8 py-12
+}
+.large-header-text{
+    @apply md:text-[4.25rem] text-[2rem]  font-semibold md:leading-[5.625rem] leading-[2.75rem] tracking-[-0.09rem]
+    
+}
+.small-header-text{
+    @apply md:text-[1.25rem] text-sm  font-medium md:leading-[1.875rem] 
+}
+.bg-radial{
+    background: radial-gradient(ellipse, #ff5f2e54 0.5%, #fff 95%);
+    border: none;
+}
+.common-text{
+    @apply  md:text-[3rem] text-2xl  font-semibold md:leading-[3.75rem] tracking-[-0.06rem]
+  
+}
+.common-sub-text{
+    @apply  md:text-[1.5rem] text-xl  font-medium md:leading-[2rem] tracking-[-0.06rem]
+  
+}
+.about-drop-text{
+    @apply  md:text-2xl text-base  font-medium md:font-medium md:leading-[3.75rem] tracking-[-0.06rem]
+  
+}
+.paragraphs-text {
+    @apply md:text-[1rem] text-sm text-text-sub font-normal leading-[1.625rem]
+}
+.paragraphs-header{
+    @apply md:text-[1.875rem] text-xl mb-8 font-medium md:font-semibold leading-[2.75rem]   
+}
+
+:root{
+    
+}
+
+body:has(.mobile-nav){
+    overflow-y: hidden;
+}
+
+@media(prefers-color-scheme:dark){
+    :root{
+
+    }
+}

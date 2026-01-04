@@ -1,0 +1,4 @@
+[
+  { "id": 1, "date": "2025-12-01", "merchant": "Coffee Shop", "category": "Food", "amount": -5.50 },
+  { "id": 2, "date": "2025-12-15", "merchant": "Salary", "category": "Income", "amount": 3000.00 }
+]
